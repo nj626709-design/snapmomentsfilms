@@ -1,5 +1,5 @@
 // Add the photographer's WhatsApp number here in international format, without + or spaces.
-const WHATSAPP_NUMBER = ""; // Example format: 919876543210
+const WHATSAPP_NUMBER = "917798754405"; // Example format: 919876543210
 
 const menuToggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".main-nav");
