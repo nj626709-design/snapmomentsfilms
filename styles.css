@@ -26,3 +26,32 @@
 .floating-instagram:hover{transform:translateY(-5px);background:#a47e51}
 @keyframes contentRise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+/* Client brand logo and package presentation */
+.brand-logo{display:block;width:190px;height:auto;max-height:66px;object-fit:contain;object-position:left center}
+.footer-logo{width:210px;max-height:90px;object-position:center;filter:brightness(0) invert(1)}
+.packages{background:#eee9e1}
+.package-category{margin:55px 0 65px}
+.package-heading{margin-bottom:25px}
+.package-heading .eyebrow{margin-bottom:8px}
+.package-heading h3,.special-card h3{font-family:"Playfair Display",serif;font-weight:400;font-size:35px;margin:0}
+.package-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.package-card{position:relative;background:#fffdfa;border:1px solid #e1d6c8;border-radius:4px;padding:27px 20px 24px;min-width:0}
+.package-card.popular{background:#f8e8d7;border-color:#d6b58f}
+.package-card h4,.special-options h4{font-family:"Playfair Display",serif;font-size:22px;font-weight:400;margin:0 0 7px}
+.package-card>strong,.special-options strong{font-family:"Playfair Display",serif;font-size:28px;font-weight:400;color:#81524d}
+.package-card>p{font-size:10px;color:#82786d;border-bottom:1px solid #e4dbd1;padding-bottom:16px;margin:8px 0 15px}
+.package-card ul,.special-options ul{padding-left:17px;margin:0;color:#655e56;font-size:10px;line-height:1.8}
+.package-card li,.special-options li{padding:2px 0}
+.popular-tag{position:absolute;top:-11px;left:18px;background:#986c5c;color:white;padding:6px 10px;border-radius:20px;font-size:8px;letter-spacing:1px}
+.special-packages{grid-template-columns:1fr 1fr;margin-top:45px}
+.special-card{background:#7d4e4a;color:#fff8f0;padding:30px;border-radius:5px}
+.special-card .eyebrow{color:#e6c5a1;margin-bottom:8px}
+.special-card h3{font-size:38px;margin-bottom:24px}
+.special-options{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.special-options h4{color:#f7dfc7}
+.special-options strong{display:block;color:white;margin-bottom:14px}
+.special-options ul{color:#f4e5d8}
+.package-footnote{font-size:10px;line-height:1.7;color:#7c746a;margin:30px 0 18px}
+.package-enquire{width:max-content}
+@media(max-width:1000px){.package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand-logo{width:160px}}
+@media(max-width:600px){.brand-logo{width:145px;max-height:58px}.footer-logo{width:180px}.package-grid,.special-packages{grid-template-columns:1fr}.package-category{margin:42px 0}.package-card{padding:25px 22px}.special-card{padding:25px 20px}.special-options{gap:15px}.special-options ul{font-size:9px}.package-heading h3,.special-card h3{font-size:31px}}
