@@ -129,3 +129,14 @@
 .gallery-footer{padding:25px 7%;background:#292723;color:#eee5db;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:9px;letter-spacing:1px}
 .gallery-footer a{color:#d8b28b}
 @media(max-width:700px){.portfolio-gallery-links{flex-direction:column;align-items:flex-start}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding-left:5%;padding-right:5%}.gallery-intro{padding:48px 6% 25px}.gallery-header{padding:20px 6%}.gallery-header img{width:145px}}
+
+/* Photo-overlay gallery links: keep the call to action inside each photograph. */
+.photo-gallery-link{display:block;position:relative;color:inherit;cursor:pointer}
+.photo-gallery-link:focus-visible{outline:3px solid #a47e51;outline-offset:4px}
+.photo-gallery-cta{display:inline-flex!important;align-items:center;gap:13px;margin-top:13px;padding:9px 12px;background:rgba(30,27,24,.78);border:1px solid rgba(255,255,255,.62);color:#fff!important;font-family:"DM Sans",sans-serif;font-size:8px!important;font-weight:600;letter-spacing:1.3px;line-height:1.2;transition:background .25s,border-color .25s}
+.photo-gallery-cta b{font-size:13px;font-weight:400;color:#d8b28b}
+.photo-gallery-link:hover .photo-gallery-cta{background:#a47e51;border-color:#a47e51}
+.intro-photo.photo-gallery-link{display:block;position:relative;overflow:hidden}
+.intro-photo.photo-gallery-link img{width:100%;height:100%;object-fit:cover}
+.intro-photo.photo-gallery-link .photo-gallery-cta{position:absolute;left:14px;bottom:14px;margin:0}
+@media(max-width:650px){.work-card .photo-gallery-cta{font-size:7px!important;padding:8px 9px;margin-top:9px}.intro-photo.photo-gallery-link .photo-gallery-cta{left:10px;bottom:10px}}
